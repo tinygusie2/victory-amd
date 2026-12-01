@@ -1,4 +1,18 @@
-# victory-amd (r13)
+# victory-amd
+
+Notes, patches and start scripts for running **VIctory**-based GTA VI builds on an **AMD Radeon** card.
+**No game files, saves or binaries are in this repository**; you need your own copy of the game.
+
+**Current: [`hydra-amd/`](hydra-amd/README.md)** — [VIctory-Hydra](https://github.com/ToLIManl/VIctory-Hydra)
+made to run on an RX 9060 XT (in-box D3D12 instead of the missing Agility SDK, the Series X profile,
+an AMD compiler-crash list): **61 ms a frame (~16 fps) in the open world, no crash**, against 265 ms for
+this repository's own r13 build below. Measurements of five builds on the same PC are in that folder.
+
+Tested on one machine: Windows 11, AMD Ryzen 5 7500F, AMD Radeon RX 9060 XT 16 GB (RDNA 4), 32 GB, 1440p.
+
+---
+
+## Older: r13
 
 A build of [VIctory](https://github.com/Marvisak/VIctory) for **AMD cards**, merged from
 [fxceless/victory-fork](https://github.com/fxceless/victory-fork) with local fixes.

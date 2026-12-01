@@ -1,0 +1,13 @@
+diff --git a/apps/victory/build.rs b/apps/victory/build.rs
+index b8d074a6..ead89ad2 100644
+--- a/apps/victory/build.rs
++++ b/apps/victory/build.rs
+@@ -1,8 +1,6 @@
+ fn main() {
+     println!("cargo:rerun-if-changed=build.rs");
+     if std::env::var("CARGO_CFG_TARGET_ENV").as_deref() == Ok("msvc") {
+-        println!("cargo:rustc-link-arg-bin=victory=/EXPORT:D3D12SDKVersion,DATA");
+-        println!("cargo:rustc-link-arg-bin=victory=/EXPORT:D3D12SDKPath,DATA");
+         println!("cargo:rustc-link-arg-bin=victory=/EXPORT:victory_hydra_register_game");
+     }
+ }
